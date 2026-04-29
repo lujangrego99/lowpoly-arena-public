@@ -16,6 +16,26 @@ Descargás el `.exe` y listo. Solo Windows.
 4. **Para crear partida**: click en **HOST**.
 5. **Para unirte**: la lista de partidas en la red aparece sola si ambos están en el mismo WiFi. Doble click en una para entrar. Si no aparece, escribí la IP del host a mano (en Windows: `cmd` → `ipconfig` → "Dirección IPv4").
 
+## ⚠ Windows va a decir que el archivo es "sospechoso"
+
+Es normal — pasa con cualquier programa hecho por un dev independiente que no pagó un certificado de firma digital ($120/año). **El juego no tiene virus**, podés verificar el código fuente en el repo privado.
+
+### Al descargar
+Edge / Chrome muestra: *"lowpoly-arena.exe no se descarga habitualmente"* con botones Cancelar / Eliminar.
+- Click en la flechita ↓ junto a **"Eliminar"** → **"Mantener"** → **"Mantener de todos modos"**.
+
+### Al abrir
+Windows Defender muestra una pantalla azul: *"Windows protegió tu PC"*.
+- Click en **"Más información"** (texto chico abajo).
+- Aparece un botón nuevo: **"Ejecutar de todos modos"**. Click ahí.
+
+Solo lo hacés la primera vez. La próxima ya no pregunta.
+
+### Si Windows directamente borra el .exe
+Tu antivirus (Windows Defender u otro) puede haberlo puesto en cuarentena.
+- Defender: abrí "Seguridad de Windows" → "Protección contra virus y amenazas" → "Historial de protección" → encontrar "lowpoly-arena.exe" y restaurarlo.
+- Otro antivirus: agregalo a la lista de exclusiones / archivos confiables.
+
 ## Controles
 
 | Tecla | Acción |
